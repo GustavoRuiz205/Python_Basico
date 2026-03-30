@@ -1,0 +1,10 @@
+salario = 2000
+idade = 28
+
+print (salario > 1000)
+print (idade > 18)
+
+if (salario > 1000 and idade > 18):
+    print('Emprestimo de Compra Aprovado')
+else:
+    print('Lamento, emprestimo negado')

@@ -1,0 +1,19 @@
+# Tabela Verdade operador E 
+
+a = True
+b = False
+c = True
+
+print('\nOperador E\n')
+print(a and a)
+print(b and c)
+print(a and b)
+print(a and c and b)
+
+print('\nOperador Ou\n')
+print(a or b)
+print(b or c)
+print(c or a)
+print(c or b)
+print(c or c)
+print(b or b)

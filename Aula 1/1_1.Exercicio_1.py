@@ -1,0 +1,7 @@
+print('Aprendendo a usar o comando print!')
+print('')
+print('Fundamentos Python 1 no Centro Treinamento - SENAI Mairinque')
+print('\n')
+print('Aprendendo a usar o comando print!')
+print('\n')
+print('Fundamentos Python 1 no Centro Treinamento - SENAI Mairinque')
